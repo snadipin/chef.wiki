@@ -8,3 +8,10 @@ Attribute files
 FILE DISTRIBUTIONS
 Templates
 Any extension to chef susch as libraries and custom resources
+
+
+files
+
+README.md 
+metadata.rb
+default.rb
