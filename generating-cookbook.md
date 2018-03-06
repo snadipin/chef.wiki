@@ -11,3 +11,33 @@ test/smoke/default/default_test.rb
 If you'd prefer to dive right in, the default recipe can be found at:
 recipes/default.rb
 [root@shilpakavirayani3 chef]# 
+
+.
+├── apache.rb
+├── gaurds.rb
+├── hello.rb
+├── motd
+├── nodes
+│   └── shilpakavirayani3.mylabserver.com.json
+└── workstation
+    ├── Berksfile
+    ├── chefignore
+    ├── LICENSE
+    ├── metadata.rb
+    ├── README.md
+    ├── recipes
+    │   ├── default.rb
+    │   ├── learn.rb
+    │   └── nodes
+    │       └── shilpakavirayani3.mylabserver.com.json
+    ├── spec
+    │   ├── spec_helper.rb
+    │   └── unit
+    │       └── recipes
+    │           └── default_spec.rb
+    └── test
+        └── smoke
+            └── default
+                └── default_test.rb
+10 directories, 16 files
+[root@shilpakavirayani3 chef]# 
